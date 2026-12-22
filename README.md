@@ -10,8 +10,8 @@ C# 5, her uygulama TEK .cs dosyasi (Host/StaticHost icine gomulu). Zip yok.
 | DHCPServer | Yusuf | 127.0.0.2:67 UDP | [ ] |
 | DNSServer | Kerem | 127.0.0.3:53 UDP | [ ] |
 | HTTPServer | Muhammed | 127.0.0.4:80 TCP | [ ] |
-| LoggerHost | Siyahi Muhammed | 127.0.0.9 -> LogServer | [ ] |
-| LogServer | Siyahi Muhammed | 127.0.0.5:5514 UDP | [ ] |
+| LoggerHost | Will Smith | 127.0.0.9 -> LogServer | [ ] |
+| LogServer | Will Smith | 127.0.0.5:5514 UDP | [ ] |
 | BSM317_Proje_Raporu.pdf | Hepsi (kendi bolumunu yazar) | - | [ ] |
 
 ## Calisma Duzeni
@@ -23,3 +23,4 @@ C# 5, her uygulama TEK .cs dosyasi (Host/StaticHost icine gomulu). Zip yok.
 
 ## Teslim
 Rapor + kodlar repo kokunde, e-postada repo linki + 5 kisinin ad-soyad, ogrenci no, ders kodu (BSM317).
+
