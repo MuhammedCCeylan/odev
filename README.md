@@ -24,3 +24,7 @@ C# 5, her uygulama TEK .cs dosyasi (Host/StaticHost icine gomulu). Zip yok.
 ## Teslim
 Rapor + kodlar repo kokunde, e-postada repo linki + 5 kisinin ad-soyad, ogrenci no, ders kodu (BSM317).
 
+
+## AI ile calisacaklar icin
+Repoyu AI ajanina ver ve soyle: **'AI_TALIMAT.md dosyasini oku, ben <modul> modulunu yaziyorum.'** Detaylar: AI_TALIMAT.md ve gorevler/. Sunum/rapor plani: SUNUM_PLANI.md
+
